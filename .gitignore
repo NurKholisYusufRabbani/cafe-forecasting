@@ -1,0 +1,5 @@
+.venv/
+*.xlsx
+*.pkl
+models/
+__pycache__/
